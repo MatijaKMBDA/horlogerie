@@ -1,0 +1,37 @@
+# dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# env files
+.env*.local
+.env
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# screenshots (dev only)
+/temporary screenshots/
+
+# raw source video (frames already extracted to public/frames/)
+*.mp4
+
+# dev screenshot scripts
+screenshot*.mjs
+
+# IDE
+.vscode/
+.idea/
